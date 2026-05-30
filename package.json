@@ -1,0 +1,17 @@
+{
+  "name": "vertex-studio-bot",
+  "version": "1.0.0",
+  "description": "Bot oficial de Vertex Studio & All Shop",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
